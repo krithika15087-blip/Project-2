@@ -1,10 +1,7 @@
-echo "# Project-2" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/krithika15087-blip/Project-2.git
-git push -u origin main
+DAY-1
+i took a glance about how many chapters and sholkas are there in gita.
+i learned about some stories of krishna arjuna .
+i explored many characters in bhagavat gita.
 
 
 
